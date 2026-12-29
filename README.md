@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mohammed+Alasad+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Web+Application+Builder+%F0%9F%9A%80;React+%7C+Laravel+%7C+UI%2FUX" alt="Typing SVG" />
+# Hi, I'm Mohammed Alasad 👋
 
-<br><br>
+### Full Stack Developer 💻 | Web Application Builder 🚀
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350" alt="coding gif"/>
-
-<h3>Full Stack Developer 💻 | Web Application Builder 🚀</h3>
+**React | Laravel | UI/UX**
 
 </div>
 
@@ -30,34 +28,15 @@ Always eager to learn new technologies and improve as a developer.
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/alasadmoh77-eng">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://facebook.com/alasad.dev">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-  </a>
-  <a href="https://instagram.com/alasad.dev">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
+- **GitHub:** [github.com/alasadmoh77-eng](https://github.com/alasadmoh77-eng)
+- **Facebook:** [facebook.com/alasad.dev](https://facebook.com/alasad.dev)
+- **Instagram:** [instagram.com/alasad.dev](https://instagram.com/alasad.dev)
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=darkgreen" alt="Python"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-</p>
+`HTML5` · `CSS3` · `JavaScript` · `PHP` · `Python` · `C++` · `C#` · `Java` · `Laravel` · `React`
 
 ---
 
