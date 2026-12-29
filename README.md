@@ -44,6 +44,7 @@ Always eager to learn new technologies and improve as a developer.
 
 | Project | Description | Live Demo |
 | --- | --- | --- |
+| [E_COOMERCE](https://github.com/alasadmoh77-eng/E_COOMERCE) | Arabic e-commerce store — search, categories, cart and checkout | [🌐 Live](https://alasadmoh77-eng.github.io/E_COOMERCE/) |
 | [portfolio](https://github.com/alasadmoh77-eng/portfolio) | Personal portfolio website | [🌐 Live](https://alasadmoh77-eng.github.io/portfolio/) |
 | [madar-admin-dashboard](https://github.com/alasadmoh77-eng/madar-admin-dashboard) | Arabic (RTL) business admin dashboard (PWA) | [🌐 Live](https://madar-admin-dashboard.vercel.app) |
 | [futurex-solutions](https://github.com/alasadmoh77-eng/futurex-solutions) | Digital agency website with RTL support | [🌐 Live](https://futurex-solutions.vercel.app) |
